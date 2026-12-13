@@ -25,6 +25,12 @@
 
 ---
 
+## English Summary
+
+Modulin is an award-winning AI education platform for Indonesian teachers, live at [modulin-ai.my.id](https://modulin-ai.my.id). It generates Kurikulum Merdeka teaching modules, assessments, and lesson materials, and won 1st Place for Best Digital Product at ExplorAItion Batch 2 (2026). The platform is built with Next.js, React, Tailwind CSS, and Google Gemini.
+
+---
+
 ## 📌 Tentang Proyek
 
 **Modulin** adalah platform revolusioner berbasis *Artificial Intelligence* (AI) yang dibangun untuk mendemokratisasi dan menyederhanakan proses administratif guru di Indonesia. Pembuatan Modul Ajar (RPP) yang sebelumnya memakan waktu berhari-hari, kini dapat diselesaikan secara komprehensif, terstruktur, dan sesuai standar **Kurikulum Merdeka** hanya dalam hitungan menit.
@@ -146,3 +152,9 @@ Untuk mengembangkan atau menjalankan proyek ini di *local machine*, pastikan And
   <i>Didesain dengan sepenuh hati untuk memajukan sistem Pendidikan Indonesia 🇮🇩</i><br>
   <b>© 2024 Modulin Team. All Rights Reserved.</b>
 </div>
+
+---
+
+## License
+
+All Rights Reserved — see [LICENSE](./LICENSE). This repository is shared for portfolio viewing and evaluation only; copying, modification, distribution, sublicensing, selling, redeployment, or commercial use requires prior written permission from the Modulin team.
