@@ -1,160 +1,77 @@
 <div align="center">
-  <img src="./public/modulin-logo-2.png" alt="Modulin Logo" width="180" />
+  <img src="./public/modulin-logo-2.png" alt="Modulin logo" width="150" />
   <h1>Modulin</h1>
-  <p><strong>Generator Modul Ajar AI untuk Kurikulum Merdeka</strong></p>
-
-  <!-- Badges -->
+  <p><strong>AI that drafts complete lesson plans for Indonesian teachers, ready to edit and export to Word.</strong></p>
   <p>
-    <img src="https://img.shields.io/badge/Next.js-13+-black?logo=next.js" alt="Next.js" />
-    <img src="https://img.shields.io/badge/React-18-blue?logo=react" alt="React" />
-    <img src="https://img.shields.io/badge/TailwindCSS-3-06B6D4?logo=tailwindcss" alt="Tailwind CSS" />
-    <img src="https://img.shields.io/badge/Gemini_AI-Powered-8E75B2?logo=google" alt="Gemini AI" />
+    <a href="https://modulin-ai.my.id"><img src="https://img.shields.io/badge/try_it-modulin--ai.my.id-1f7a67" alt="Try Modulin" /></a>
+    <img src="https://img.shields.io/badge/Next.js-16-black?logo=next.js" alt="Next.js 16" />
+    <img src="https://img.shields.io/badge/React-19-blue?logo=react" alt="React 19" />
+    <img src="https://img.shields.io/badge/Gemini-API-8E75B2?logo=google" alt="Gemini API" />
   </p>
+  <p>English | <a href="README.id.md">Bahasa Indonesia</a></p>
 </div>
 
----
+![Modulin home page](docs/screenshot.jpg)
 
-## 📖 Daftar Isi
-1. [Tentang Proyek](#-tentang-proyek)
-2. [Fitur Utama](#-fitur-utama)
-3. [Arsitektur & Teknologi](#-arsitektur--teknologi)
-4. [Struktur Folder](#-struktur-folder)
-5. [Panduan Instalasi](#-panduan-instalasi)
-6. [Alur Penggunaan (User Flow)](#-alur-penggunaan-user-flow)
-7. [Roadmap](#-roadmap)
+Indonesian teachers write a *modul ajar* (lesson plan) for each topic, in a fixed official structure with learning goals, activities, worksheets and assessment rubrics. Modulin drafts the whole document from a short form, and the teacher then reviews and edits it.
 
----
+**1st Place, Best Digital Product, ExplorAItion Batch 2 (2026).**
 
-## English Summary
+## What it does
 
-Modulin is an award-winning AI education platform for Indonesian teachers, live at [modulin-ai.my.id](https://modulin-ai.my.id). It generates Kurikulum Merdeka teaching modules, assessments, and lesson materials, and won 1st Place for Best Digital Product at ExplorAItion Batch 2 (2026). The platform is built with Next.js, React, Tailwind CSS, and Google Gemini.
+- **Drafts all the parts**: learning outcomes, goals, activities, worksheets, and assessment rubrics.
+- **Follows the official structure** of BSKAP Kemendikbudristek No. 032/H/KR/2024.
+- **Six teaching models**: problem-based, project-based, discovery, inquiry, cooperative, and CIRC, each with its own lesson steps.
+- **Grounded in curriculum references**: relevant passages are looked up first and given to the model.
+- **Editable result**: a rich text editor in the browser, not a locked PDF.
+- **Export** to Word and PDF.
 
----
+## How it works
 
-## 📌 Tentang Proyek
-
-**Modulin** adalah platform revolusioner berbasis *Artificial Intelligence* (AI) yang dibangun untuk mendemokratisasi dan menyederhanakan proses administratif guru di Indonesia. Pembuatan Modul Ajar (RPP) yang sebelumnya memakan waktu berhari-hari, kini dapat diselesaikan secara komprehensif, terstruktur, dan sesuai standar **Kurikulum Merdeka** hanya dalam hitungan menit.
-
-Dengan memanfaatkan kecerdasan generatif **Google Gemini AI**, Modulin tidak hanya menghasilkan teks dasar, tetapi secara pintar melakukan riset cakupan materi, Capaian Pembelajaran (CP), Tujuan Pembelajaran (TP), hingga menyusun rubrik penilaian dan Lembar Kerja Peserta Didik (LKPD) yang valid secara pedagogis.
-
----
-
-## ✨ Fitur Utama
-
-### 🧠 1. AI Auto-Research Engine
-Cukup dengan memasukkan identitas singkat seperti "Mata Pelajaran", "Fase/Kelas", dan "Topik", AI secara otomatis:
-- Menarik referensi standar capaian Kurikulum Merdeka.
-- Merumuskan rasionalisasi, Capaian Pembelajaran, dan Tujuan Pembelajaran.
-- Membatasi *scope* materi agar sangat relevan dengan fase kognitif siswa.
-
-### 📚 2. Dukungan Multi-Model Pembelajaran
-Generator Modulin tidak statis; ia mampu beradaptasi dengan berbagai metode pengajaran saintifik dan modern yang dianjurkan oleh Kemendikbud:
-- **PBL (Problem Based Learning)**
-- **PjBL (Project Based Learning)**
-- **Discovery Learning & Inquiry Learning**
-- **Cooperative Learning**
-- Lengkap dengan *sintaks* (langkah-langkah operasional) yang disisipkan otomatis ke dalam skenario kegiatan Inti.
-
-### 📝 3. Editor Dokumen Terintegrasi (WYSIWYG)
-Modul yang dihasilkan oleh AI bukan dokumen kaku (PDF mati), melainkan masuk ke dalam **Workspace Editor (Rich Text)** layaknya Microsoft Word di dalam browser. Guru dapat memodifikasi kalimat, menambah narasi lokal, atau memperbaiki format sebelum memfinalisasi modul.
-
-### 📄 4. One-Click Export (PDF & Word)
-Mendukung ekspor langsung ke format `.pdf` (untuk langsung dicetak/dibagikan) dan `.docx` (untuk diedit lebih mendalam di MS Word di luar aplikasi).
-
----
-
-## 🛠️ Arsitektur & Teknologi
-
-Proyek ini dibangun di atas *modern web stack* untuk memastikan performa tinggi (fast-load), SEO yang dioptimasi, serta antarmuka yang sangat responsif:
-
-- **Framework:** [Next.js (App Router)](https://nextjs.org/) - Digunakan untuk *Server-Side Rendering (SSR)* dan pengaturan *Routing* yang modern.
-- **UI & Styling:** [Tailwind CSS](https://tailwindcss.com/) - *Utility-first CSS framework* untuk mempercepat pembuatan desain sistem yang presisi dan responsif.
-- **Komponen & Ikon:** Menggunakan pustaka *shadcn/ui* (internalisasi) dan [Lucide React](https://lucide.dev/) untuk ikon yang bersih, ringan, dan vektor-based.
-- **AI Integration:** *Google Gemini Pro API* - Model bahasa berukuran masif (LLM) yang mengatur logika pengolahan data kurikulum.
-- **Tipografi:** Menggunakan kombinasi font elegan **Inter** dan **Plus Jakarta Sans** via Google Fonts.
-
----
-
-## 📂 Struktur Folder
-
-```text
-📦 Exploraition-Education
- ┣ 📂 public               # Aset statis global (Ikon, Favicon, Logo maskot Modulin)
- ┣ 📂 markdown             # Dokumentasi master proyek (PRD, Arsitektur, Sistem Desain, Aturan)
- ┣ 📂 src
- ┃ ┣ 📂 app                # Core Next.js App Router (Halaman utama, Layout global, CSS)
- ┃ ┣ 📂 components         # Komponen UI Reusable (Button, Card, Form input, Navbar)
- ┃ ┗ 📂 lib                # Utility functions, helpers, dan konfigurasi library (jika ada)
- ┣ 📜 components.json      # Konfigurasi shadcn/ui dan registry komponen
- ┣ 📜 package.json         # Daftar dependensi, metadata project, dan script NPM
- ┣ 📜 tailwind.config.ts   # Konfigurasi desain sistem warna (canvas, primary, surface)
- ┗ 📜 README.md            # Dokumentasi utama repositori
+```mermaid
+flowchart LR
+    A[Short form: subject, phase, topic, model] --> B[Look up curriculum references]
+    B --> C[Gemini returns structured JSON]
+    C --> D[Editor in the browser]
+    D --> E[Word or PDF]
+    D --> F[(Supabase)]
 ```
 
----
+| Path | Contents |
+|---|---|
+| `src/app/(dashboard)/` | Form, editor, and saved modules |
+| `src/app/api/` | Generation, reference lookup, modules, and Word export |
+| `src/lib/rag/` | Curriculum references and retrieval |
+| `src/lib/export/` | Word document builder |
+| `schema/` | Supabase database schema |
+| `markdown/` | Product and architecture notes (Indonesian) |
 
-## 🚀 Panduan Instalasi (Development Mode)
+Built with Next.js, React, Tailwind CSS, Tiptap, Auth.js, Supabase, and the Google Gemini API.
 
-Untuk mengembangkan atau menjalankan proyek ini di *local machine*, pastikan Anda telah menginstal [Node.js](https://nodejs.org/) (disarankan versi 18 ke atas) dan manajer paket seperti NPM, Yarn, atau PNPM.
+## Run it for evaluation
 
-1. **Clone repositori ini:**
-   ```bash
-   git clone https://github.com/zeovarince/Exploraition-Education.git
-   ```
+You need Node.js 20.9 or newer, a Supabase project, and a [Gemini API key](https://aistudio.google.com/apikey).
 
-2. **Masuk ke direktori proyek:**
-   ```bash
-   cd Exploraition-Education
-   ```
+```bash
+git clone https://github.com/ZekkCode/Exploraition-Education-Modulin.git
+cd Exploraition-Education-Modulin
+npm install
+cp .env.example .env.local
+npm run dev
+```
 
-3. **Install semua dependensi eksternal:**
-   ```bash
-   npm install
-   ```
+Fill in `.env.local`, run `schema/modulin_schema.sql` in the Supabase SQL editor, then open <http://localhost:3000>. Keep `GEMINI_API_KEY` on the server: never give it a `NEXT_PUBLIC_` prefix.
 
-4. **Persiapan Environment Variable (.env):**
-   *(Opsional namun disarankan saat nanti fitur AI diaktifkan)* Buat file `.env.local` di root proyek dan berikan API Key Gemini:
-   ```env
-   NEXT_PUBLIC_GEMINI_API_KEY="masukkan_api_key_anda_disini"
-   ```
+## Planned
 
-5. **Jalankan Server Development Lokal:**
-   ```bash
-   npm run dev
-   ```
+- Turn a lesson plan into presentation slides
+- Question bank linked to each topic
+- Dark mode
 
-6. **Akses Aplikasi:**
-   Buka peramban (browser) dan navigasikan ke [http://localhost:3000](http://localhost:3000). Setiap perubahan kode (Hot Reload) akan langsung terlihat.
+## Team
 
----
-
-## 🔄 Alur Penggunaan Aplikasi (User Flow)
-
-1. **Eksplorasi Landing Page:** Pengguna membaca *value proposition* dan fitur Modulin.
-2. **Form Identitas Modul:** Menekan CTA "Buat Modul" lalu mengisi form identitas (Nama Guru, Sekolah, Mapel, Kelas/Fase, Topik).
-3. **Seleksi Metodologi:** Pengguna memilih metode pengajaran yang sesuai (misal: PBL).
-4. **Proses Generasi AI:** Sistem memanggil *engine* AI untuk menyusun kerangka, riset materi, hingga rubrik penilaian (menampilkan layar loading yang interaktif).
-5. **Mode Editor (Preview):** Modul ditampilkan secara utuh dalam editor web. Pengguna berhak menambah atau menghapus bagian tertentu.
-6. **Ekspor Akhir:** Pengguna menekan tombol "Download PDF" atau "Download Word". Modul siap digunakan untuk mengajar!
-
----
-
-## 🗺️ Roadmap Masa Depan (To-Do List)
-
-- [ ] **Sistem Autentikasi (Auth):** Fitur Login/Register (menggunakan NextAuth/Clerk).
-- [ ] **Cloud Storage / Database:** Integrasi Supabase atau PostgreSQL agar guru bisa menyimpan *draft* modul dan history generasi.
-- [ ] **Auto-Presentation (PPT):** Fitur konversi ajaib dari Modul Ajar menjadi file Presentasi/Bahan Tayang PowerPoint.
-- [ ] **Bank Soal Terintegrasi:** Generator asesmen sumatif/formatif yang langsung terhubung ke topik modul.
-- [ ] **Dark Mode:** Tema mode gelap untuk kenyamanan mata pengguna saat mengedit di malam hari.
-
----
-<div align="center">
-  <i>Didesain dengan sepenuh hati untuk memajukan sistem Pendidikan Indonesia 🇮🇩</i><br>
-  <b>© 2024 Modulin Team. All Rights Reserved.</b>
-</div>
-
----
+[ZekkCode](https://github.com/ZekkCode), [zeovarince](https://github.com/zeovarince), and [Renoslendra](https://github.com/Renoslendra).
 
 ## License
 
-All Rights Reserved — see [LICENSE](./LICENSE). This repository is shared for portfolio viewing and evaluation only; copying, modification, distribution, sublicensing, selling, redeployment, or commercial use requires prior written permission from the Modulin team.
+All rights reserved, see [LICENSE](./LICENSE). The code is public for portfolio review and evaluation. Any other use needs written permission from the Modulin team.
